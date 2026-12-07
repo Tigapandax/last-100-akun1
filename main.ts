@@ -2,7 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const MAX = 280;
 const ENTRY =
-  "I'd spend my last $100 on $55 to fix my glasses and $45 for a month of bus passes, because every second chance starts with reading the form clearly and showing up.";
+  "I'd spend my last $100 on $55 to fix my glasses and $45 for a month of bus passes, because every second chance starts with reading the form clearly and showing up on time.";
 
 function validate(text: string): void {
   if (typeof text !== "string" || text.trim().length === 0) throw new Error("entry must be non-empty text");
